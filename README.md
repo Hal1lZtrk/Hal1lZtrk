@@ -20,11 +20,11 @@ I'm currently open to work in industrial automation roles (PLC / SCADA / control
 
 | Project | Description | Tech |
 |---|---|---|
-| Fully Automatic Palletizer (2024) | Development and simulation of a complete automatic palletizing system, including the PLC control software | B&R Automation Studio, C++ |
-| MTP Gateway (2025) | Gateway based on the Module Type Package (MTP) standard for integrating brownfield machinery into modular plants | ZENON (COPA-DATA), OPC UA |
-| ACROBOT Robotic Arm (2026) | Control system design for an underactuated robotic arm | Python, LQR, MPC, RK4 |
+| [MTP Gateway](https://github.com/Hal1lZtrk/MTP-Brownfield-gateway) (M.Sc. thesis, 2026) | Gateway based on the Module Type Package (MTP) standard for integrating brownfield machinery into modular plants | ZENON (COPA-DATA), OPC UA, TwinCAT ADS |
+| [ACROBOT Optimal Control](https://github.com/Hal1lZtrk/Acrobot-Optimal-Control) (2025) | Control system design for an underactuated robotic arm | Python, LQR, MPC, RK4 |
+| [Multibox Palletizer](https://github.com/Hal1lZtrk/multibox-palletizer) (2024) | Development and simulation of a complete automatic palletizing system, including the PLC control software | B&R Automation Studio, Structured Text |
 
-> Each project has its own repository with documentation. Links will be added as they are published.
+> All my projects, with screenshots and simulation demos, are on my website: [halil-ozturk.com/en/projects](https://halil-ozturk.com/en/projects/)
 
 ## 🛠️ Tech stack
 
@@ -41,9 +41,10 @@ Hardware: PLCs, sensors, actuators, multimeter, oscilloscope
 
 ## 🌍 Languages
 
-English (C2) · Turkish (native) · Italian (A2, improving)
+English (C2) · Turkish (native) · Italian (B2)
 
 ## 📫 Get in touch
 
-- LinkedIn: [linkedin.com/in/i-halil-öztürk-541685287](https://www.linkedin.com/in/i-halil-öztürk-541685287)
+- Website: [halil-ozturk.com](https://halil-ozturk.com)
+- LinkedIn: [linkedin.com/in/ibrahim-halil-öztürk-541685287](https://www.linkedin.com/in/ibrahim-halil-%C3%B6zt%C3%BCrk-541685287/)
 - Email: ozturkibrahimhalil91@gmail.com

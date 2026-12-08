@@ -26,6 +26,11 @@ I'm currently open to work in industrial automation roles (PLC / SCADA / control
 
 > All my projects, with screenshots and simulation demos, are on my website: [halil-ozturk.com/en/projects](https://halil-ozturk.com/en/projects/)
 
+## 🎮 Games & tools
+
+- 🚇 **[Metro Lineo · 2040](https://halil-ozturk.com/metro-lineo/)**: a free browser game where you draw metro lines on real maps of 85 cities.
+- 🗳️ **[Türkiye Election Simulator](https://halil-ozturk.com/secim-simulasyonu/)**: see how votes turn into seats with the D'Hondt method. Free, no ads.
+
 ## 🛠️ Tech stack
 
 Languages: Python, C/C++, MATLAB
